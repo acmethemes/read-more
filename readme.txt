@@ -43,10 +43,6 @@ The exceptions to license are as follows:
 
 == Screenshots ==
 
-- https://pixabay.com/en/notebooks-cafe-blog-mobile-569121/ - License CC0 Public Domain
-- https://pixabay.com/en/man-person-people-adult-guy-model-1786511/ - License CC0 Public Domain
-- https://pixabay.com/en/feet-legs-standing-waiting-crossed-349687/ - License CC0 Public Domain
-- https://pixabay.com/en/women-lake-fashion-people-outdoors-1784755/ - License CC0 Public Domain
 
 
 == Changelog ==
